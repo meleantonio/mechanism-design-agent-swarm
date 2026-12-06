@@ -22,7 +22,7 @@ A sub-agent does a piece of the work and hands back the result that job needs. A
 
 ## Privacy
 
-- This repository stays private.
+- This repository is public. Treat everything in it as public; do not commit private material.
 - Do not commit secrets, API keys, or a `.env` file.
 - Do not push to the anchor repository, and do not paste its manuscript or research-note prose.
 - Do not edit `meleantonio/AC4E_EIEF_Luiss`.
